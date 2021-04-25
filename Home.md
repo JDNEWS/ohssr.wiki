@@ -7,7 +7,7 @@
 无法访问 ohssr.shop ,ohssr.fun，ohssr.nl，ohssr.xyz ,ohssr.org,ohssr.club,ohssr.live,ohssr.cloud,ohssr.de,ohssr.info,ohssr.biz,ohssr.work,ohssr.art
 注意：ohssr.ren 已经不可用 请大家保存ohssr99.xyz以便查询最新网址
 
-ohssr.wang 可用
+ohssr.wang 可用[吉祥](www.jxf7927.com)
 
 ohssr.buzz 可用
 
