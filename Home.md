@@ -11,7 +11,7 @@ ohssr.wang 可用[吉祥](www.jxf7927.com)
 
 ohssr.buzz 可用
 
-ohssr.red可用
+ohssr.red可用[www.jxf7927.com](www.jxf7927.com)
 
 ohssr.net.cn 可用
 
